@@ -1,14 +1,14 @@
 {
-	"geode": "4.7.0",
+	"geode": "5.7.1",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074",
-		"mac": "2.2074",
-		"ios": "2.2074"
+		"win": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081",
+		"android": "2.2081"
 	},
-	"id": "radik569.layoutmaker",
+	"id": "raydeeux.layoutmaker",
 	"name": "LayoutMaker",
 	"version": "v1.0.0",
-	"developer": "radik569",
-	"description": "Turn any level into a layout"
+	"developer": "RayDeeUx",
+	"description": "Turn any level into a layout."
 }
